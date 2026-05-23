@@ -1,0 +1,36 @@
+# IDE / Editor folders and files
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+.classpath
+.project
+.settings/
+.factorypath
+.sts4-cache
+.apt_generated
+.springBeans
+
+# Build and compilation outputs
+**/target/
+**/build/
+**/bin/
+**/out/
+
+# Log files
+*.log
+**/logs/
+
+# Maven wrapper binaries
+**/maven-wrapper.jar
+
+# Local OS files
+.DS_Store
+Thumbs.db
+
+# Docker volumes or temporary local configuration/data directories
+**/mysql_data/
+**/data/
+.env
+.env.local
